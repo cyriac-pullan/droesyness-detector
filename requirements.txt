@@ -1,0 +1,7 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.10.0
+imutils>=0.5.4
+dlib>=19.24.0
+screen-brightness-control>=0.20.0
+plyer>=2.1.0
